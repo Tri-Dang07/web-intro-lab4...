@@ -1,0 +1,59 @@
+# web-intro-lab4...
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Nhiều Trang Giả Định</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 20px; background: #333; padding: 10px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    section { margin-top: 30px; padding: 15px; border-bottom: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+
+  <!-- TODO 1: Cấu trúc HTML chính (Thanh điều hướng 3 liên kết giả định) -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#trang-chu">Trang chủ</a></li>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- TODO 2: Bổ sung nội dung phân biệt Website và Webpage -->
+  <main>
+    <section id="trang-chu">
+      <h2>Trang chủ: Phân biệt Website và Webpage</h2>
+      <ul>
+        <li><strong>Webpage (Trang web):</strong> Là một trang đơn lẻ (ví dụ: chính file <code>index.html</code> này).</li>
+        <li><strong>Website:</strong> Là một tập hợp gồm nhiều webpage liên kết lại với nhau. Thanh <code>&lt;nav&gt;</code> ở trên chính là công cụ để điều hướng giữa các webpage trong một website.</li>
+      </ul>
+    </section>
+
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <p>Đây là trang web thực hành thiết kế giao diện đa trang giả định bằng liên kết nội bộ.</p>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <form action="#" method="POST">
+        <input type="text" placeholder="Họ và tên" required>
+        <input type="email" placeholder="Email" required>
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- TODO 3: Thêm script (không bắt buộc) -->
+  <script>
+    console.log("Hệ thống điều hướng giả định đã sẵn sàng.");
+  </script>
+
+</body>
+</html>
